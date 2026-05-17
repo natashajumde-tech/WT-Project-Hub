@@ -1,0 +1,107 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body {
+    background-color: #f4f4f4;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #111;
+    color: white;
+}
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+.hero {
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(135deg, #111, #444);
+    color: white;
+}
+.hero-content h1 {
+    font-size: 3.5rem;
+    margin-bottom: 15px;
+}
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+.cta-button {
+    padding: 15px 30px;
+    font-size: 1.1rem;
+    background-color: #ff4500;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+.cta-button:hover {
+    background-color: #cc3700;
+}
+/* Practicals Dashboard Styles */
+.dashboard-section {
+    padding: 60px 40px;
+    background-color: #1a1a1a;
+    color: #fff;
+    text-align: center;
+}
+.dashboard-section h2 {
+    font-size: 2.5rem;
+    color: #ff4500;
+    margin-bottom: 10px;
+}
+.subtitle {
+    color: #cbd6dc;
+    margin-bottom: 40px;
+    font-size: 1.1rem;
+}
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+.dash-card {
+    background: #2a2a2a;
+    border: 1px solid #333;
+    padding: 25px 20px;
+    border-radius: 8px;
+    color: #fff;
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+    cursor: pointer;
+}
+.dash-card:hover {
+    transform: translateY(-5px);
+    border-color: #ff4500;
+    background: #333;
+}
+.dash-card strong {
+    font-size: 1.3rem;
+    color: #ff4500;
+}
+.dash-card span {
+    font-size: 0.95rem;
+    color: #cbd6dc;
+}
